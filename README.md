@@ -25,5 +25,6 @@ Lihat `data/README.md`.
 Model hanya memperkirakan emosi dari teks, bukan membaca perasaan asli seseorang.
 
 ## Anggota Kelompok
-- Nama 1 - tugas
-- Nama 2 - tugas
+- Nama 1 - gw
+- Nama 2 - aku
+- nama 3 - saya
